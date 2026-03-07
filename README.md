@@ -1,16 +1,19 @@
-## Hi there 👋
+# Assalamu Alaikum 👋
 
-<!--
-**buharimby22/buharimby22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Buhari Yahaya.
 
-Here are some ideas to get you started:
+I am a student learning Cloud and DevOps Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Learning
+- Linux
+- Git & GitHub
+- Docker
+- Cloud Computing
+
+## 🎯 My Goal
+To become a professional DevOps engineer and grow MBY Tutorials Hub to teach others about technology.
+
+## 🛠 Tools I'm Learning
+- Git
+- Docker
+- Linux
