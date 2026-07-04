@@ -49,7 +49,7 @@ Deep dive into AWS networking fundamentals with a production-ready VPC setup.
 
 I'm always eager to collaborate on cloud projects, discuss infrastructure challenges, and share knowledge with the community. Feel free to reach out:
 
-- **LinkedIn:** [linkedin.com/in/buhari-yahaya](https://linkedin.com/in/buhari-yahaya)
+- **LinkedIn:** [linkedin.com/in/buhari-yahaya-3588a63bb](https://www.linkedin.com/in/buhari-yahaya-3588a63bb)
 - **Email:** [buharimby22@example.com](mailto:buharimby22@example.com)
 
 ---
