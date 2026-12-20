@@ -1,59 +1,59 @@
-# Hey there! 👋 I'm Buhari Yahaya
+# Hi, I'm Buhari Yahaya 👋
 
-**Assalamu Alaikum!** Welcome to my GitHub profile. I'm a **Cloud & DevOps Engineer** passionate about building scalable cloud infrastructure, automating deployments, and architecting robust solutions on cloud platforms.
+### Cloud & DevOps Engineer | AWS | Docker | Terraform | CI/CD
 
-## 🚀 About Me
+I am a Cloud & DevOps Engineer passionate about cloud infrastructure, automation, containerization, and reliable application deployment.
 
-I'm a Cloud & DevOps Engineer with expertise in designing and deploying multi-tier cloud architectures. I specialize in infrastructure automation, cloud networking, and containerized deployments across **AWS** and **Azure**. I'm driven by the challenge of optimizing cloud operations, ensuring high availability, and enabling seamless CI/CD pipelines. Beyond engineering, I'm committed to growing **MBY Tutorials Hub** to educate others about cloud and DevOps technologies.
+I enjoy turning application code into working, accessible services through cloud technologies and DevOps practices.
 
-## ☁️ Tech Stack
+### 🚀 Technical Skills
 
-**Cloud Platforms:** AWS (VPC, EC2, NAT Gateway, Security Groups, IAM), Azure  
-**Infrastructure & IaC:** Terraform, CloudFormation, Infrastructure-as-Code best practices  
-**DevOps Tools:** Docker, Kubernetes, Git, GitHub, CI/CD pipelines  
-**Networking:** VPC design, subnets, routing, security groups, NAT gateways  
-**Systems:** Linux, Bash scripting, Python  
+| Category | Technologies |
+|---|---|
+| Cloud | AWS (EC2, IAM, ECR, SSM) |
+| Containers | Docker, Docker Compose |
+| Infrastructure as Code | Terraform |
+| Configuration Management | Ansible |
+| CI/CD | GitHub Actions |
+| Operating Systems | Linux, Ubuntu |
+| Web Server | Nginx |
+| Version Control | Git, GitHub |
 
-## 🌟 Featured Labs & Projects
+### ⭐ Featured Project
 
-### Week 7 Lab 1 – Multi-Tier VPC Architecture
-Deep dive into AWS networking fundamentals with a production-ready VPC setup.
-- **Tech:** AWS (VPC, Subnets, Internet Gateway, NAT Gateway, Route Tables, Security Groups, EC2)
-- **Highlights:**
-  - Designed multi-AZ VPC with public and private subnets across eu-west-1
-  - Configured Internet Gateway for public subnet internet access
-  - Set up NAT Gateway with Elastic IP for private subnet egress traffic
-  - Implemented security groups for network access control
-  - Launched and verified EC2 instance connectivity in production environment
+**Artiqora – Job Dispatch Network**
 
-## 🎯 Current Focus
+My Cloud & DevOps capstone project, demonstrating practical cloud infrastructure and automated application deployment.
 
-- 🔭 Designing and deploying **full-stack applications** across cloud platforms
-  - Frontend deployment strategies (CDN, static hosting)
-  - Backend microservices architecture
-  - Database provisioning and optimization
-- 🌱 Deepening expertise in **infrastructure automation** and **DevOps best practices**
-- 💬 Ask me about AWS networking, cloud architecture, Docker, or DevOps workflows
-- 🎓 Exploring Kubernetes orchestration and advanced CI/CD patterns
-- 📚 Building content for **MBY Tutorials Hub** to teach cloud and DevOps concepts
+- AWS infrastructure provisioning with Terraform.
+- Server configuration using Ansible.
+- Docker containerization.
+- Frontend and backend CI/CD with GitHub Actions.
+- Amazon ECR image storage.
+- Secure AWS authentication using OIDC.
+- Automated deployment through AWS Systems Manager.
+- Application health checks and backend rollback.
 
-## 🏆 What I Bring to the Table
+🌐 **Live Application:** https://artiqora.duckdns.org
 
-✅ **Cloud Architecture Design** - Multi-tier VPCs, security-first networking  
-✅ **Infrastructure Automation** - IaC tools and CI/CD integration  
-✅ **Full-Stack Deployment** - Frontend, backend, and database provisioning  
-✅ **Technical Education** - Sharing knowledge through tutorials and community engagement  
-✅ **Cloud Best Practices** - Security, scalability, cost optimization  
+### 🎯 What I Can Help With
 
-## 🤝 Let's Connect!
+- AWS application deployment
+- Docker containerization
+- CI/CD pipeline implementation
+- Terraform infrastructure provisioning
+- Linux server administration
+- Website deployment and configuration
 
-I'm always eager to collaborate on cloud projects, discuss infrastructure challenges, and share knowledge with the community. Feel free to reach out:
+### 📚 Currently Growing
 
-- **LinkedIn:** [linkedin.com/in/buhari-yahaya-3588a63bb](https://www.linkedin.com/in/buhari-yahaya-3588a63bb)
-- **Email:** [buharimby22@example.com](mailto:buharimby22@example.com)
+Continuously improving my skills in cloud engineering, DevOps automation, infrastructure security, and production deployments.
 
----
+### 🤝 Let's Connect
 
-**⭐ If you find my projects helpful or learn something from my labs, consider giving them a star! Every contribution helps!**
+I am open to freelance opportunities, collaborations, and practical cloud engineering projects.
 
-Thanks for visiting! Let's build something amazing in the cloud! ☁️🚀
+- **GitHub:** https://github.com/buharimby22
+- **Portfolio Project:** https://artiqora.duckdns.org
+
+**Reliable Infrastructure. Automated Delivery. Scalable Solutions.**
